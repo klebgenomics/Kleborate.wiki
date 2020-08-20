@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" alt="Kleborate" width="400"></p>
+<p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/logo.png" alt="Kleborate" width="400"></p>
 
 Kleborate is a tool to screen genome assemblies of _Klebsiella pneumoniae_ and the _Klebsiella pneumoniae_ species complex (KpSC) for:
  * MLST sequence type
