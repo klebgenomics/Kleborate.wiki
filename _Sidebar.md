@@ -1,5 +1,13 @@
 * [[Home]]
 * [[Background]]
 * [[Installation]]
-* Typing
+* [[Usage]]
+* Typing available in Kleborate
+  * [[Assembly quality & species detection]]
   * [[MLST]]
+  * [[Acquired virulence loci]]
+  * [[Antimicrobial resistance]]
+  * [[Serotype prediction]]
+* [[Scores and counts]]
+* [[Tests and example outputs]]
+* [[Typing from Illumina reads with SRST2]]
