@@ -10,8 +10,7 @@ Kleborate is a tool to screen genome assemblies of _Klebsiella pneumoniae_ and t
  
 For _Klebsiella_ outside of the KpSC, Kleborate will accurately determine the species and will report the presence of any accessory genes detected (AMR, virulence, K & O types); however species-focused markers (mutational resistance, MLST) will not be reported.
 
-To learn more about taxonomy and population genomics of the _Klebsiella pneumoniae_ and the species complex, and what we know so far about the distribution of AMR, virulence and K types in the _Klebsiella pneumoniae_ population, see [Wyres, Lam & Holt, 2020, Nature Reviews Microbiology](https://www.nature.com/articles/s41579-019-0315-1).
-
+See [[Background]] for more information on what Kleborate does and why.
 
 #### Citing Kleborate
 
