@@ -1,5 +1,3 @@
-## Screening details
-
 ### Assembly quality metrics
 
 The quality and completeness of Kleborate results depends on the quality of the input genome assemblies. We provide some basic assembly statistics (contig count,	N50,	largest contig size, detection of ambiguous bases) to help users understand their Kleborate results in the context of assembly quality, but we recommend users conduct more comprehensive QC themselves before running Kleborate (e.g. screen for contamination, etc).
@@ -31,26 +29,3 @@ Kleborate is designed for detailed genotyping of the well-studied _K. pneumoniae
 More distant _Klebsiella_ species (_oxytoca_, _michiganensis_, _grimontii_ and _aerogenes_) will be accurately identified by Kleborate, although please note that the diversty and relevance of _K. pneumoniae_ virulence factors in these species is not yet well understood.
 
 Kleborate will also yield reliable species identifications across the family Enterobacteriaceae, as different species sometimes end up in _Klebsiella_ collections. These names are again assigned based on the clades in a mashtree, but were not as carefully curated as the _Klebsiella_ species (so take them with a grain of salt).
-
-
-
-### MLST
-
-Genomes identified by Kleborate as belonging to the _K. pneumoniae_ species complex are then subjected to multi-locus sequence typing (MLST) using the 7-locus scheme described at the [_K. pneumoniae_ BIGSdb hosted at the Pasteur Institute](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). Note that this scheme is not specific to _K. pneumoniae sensu stricto_ but covers the whole [_K. pneumoniae_ species complex](#klebsiella-species). A copy of the MLST alleles and ST definitions is stored in the [data directory](https://github.com/katholt/Kleborate/tree/master/kleborate/data) of this repository. See [above](#updating-the-mlst-database) for instructions on how to update the MLST database in your copy of Kleborate.
-
-Notes on Kleborate's MLST calls:
-* Kleborate makes an effort to report the closest matching ST if a precise match is not found.
-* Imprecise allele matches are indicated with a `*`.
-* Imprecise ST calls are indicated with `-nLV`, where n indicates the number of loci that disagree with the ST reported. So `258-1LV` indicates a single-locus variant of (SLV) of ST258, i.e. 6/7 loci match ST258.
-
-*Note that allele definitions for ST1047 and ST1078 were changed in the MLST database in Feburary 2018, and these new allele combinations are incorporated in Kleborate since v0.4.0. This is highly unusual and other allele and ST assignment should be stable across versions.*
-
-|allele         |ST1047 old     |ST1047 current |ST1078 old     |ST1078 current |
-| ------------- | ------------- |---------------|---------------|---------------|
-|_gapA_         |10             |2              |16             |4              |
-|_infB_         |20             |1              |18             |5              |
-|_mdh_          |1              |2              |1              |1              |
-|_pgi_          |1              |20             |76             |3              |
-|_phoE_         |9              |7              |47             |12             |
-|_rpoB_         |11             |1              |1              |4              |
-|_tonB_         |14             |4              |124            |46             |
