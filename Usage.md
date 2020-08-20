@@ -1,12 +1,15 @@
 ## Basic usage
 
-__Screen some genomes for MLST and virulence loci:__<br>
+__Basic screening for species, MLST and virulence loci:__<br>
 `kleborate -o results.txt -a *.fasta`
 
-__Also screen for resistance genes:__<br>
+__Turn on screening for resistance genes:__<br>
 `kleborate --resistance -o results.txt -a *.fasta`
 
-__Turn on all of Kleborate's optional screens (resistance genes, species check and both K and O loci):__<br>
+__Turn on screening for K & O antigen loci:__<br>
+`kleborate --kaptive -o results.txt -a *.fasta`
+
+__Turn on all of Kleborate's optional screens (resistance genes, K and O loci):__<br>
 `kleborate --all -o results.txt -a *.fasta`
 
 __Screen everything in a set of gzipped assemblies:__<br>
@@ -14,7 +17,7 @@ __Screen everything in a set of gzipped assemblies:__<br>
 
 
 
-## Full usage
+## Full usage options
 
 ```
 usage: kleborate -a ASSEMBLIES [ASSEMBLIES ...] [-r] [-s] [--kaptive_k]
