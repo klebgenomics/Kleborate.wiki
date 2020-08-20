@@ -1,5 +1,6 @@
-Kleborate outputs a simple categorical virulence score, and if resistance screening is enabled, an antimicrobial resistance score as well. These scores provide a rough categorisation of the strains to facilitate monitoring resistance-virulence convergence:
+Kleborate outputs a simple categorical virulence score, and if resistance screening is enabled, an antimicrobial resistance score as well. These scores provide a rough categorisation of the strains to facilitate monitoring resistance-virulence convergence.
 
+### Virulence score
 * The virulence score ranges from 0 to 5:
   *	0 = none of the acquired virulence loci (i.e. negative for all of yersiniabactin, colibactin, aerobactin)
   *	1 = yersiniabactin
@@ -10,12 +11,15 @@ Kleborate outputs a simple categorical virulence score, and if resistance screen
 
 Note salmochelin (_iro_) is not explicitly considered in the virulence score, for simplicity. Salmochelin typically appears alongside aerobactin on the _Kp_ virulence plasmids, and so presence of aerobactin (score of 3-5) generally implies presence of salmochelin. However we prioritise aerobactin in the calculation of the score, as aerobactin is specifically associated with growth in blood and is a stronger predictor of the hypervirulence phenotype (see [this review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6349525/)). Salmochelin is also occasionally present with _ybt_, in the ICE_Kp_ variant - ICE_Kp1_, but this will still score 1.
 
-  
+### Resistance score
+
 * The resistance score ranges from 0 to 3:
   * 0 = no ESBL, no carbapenemase (regardless of colistin resistance)
   * 1 = ESBL, no carbapenemase (regardless of colistin resistance)
   * 2 = Carbapenemase without colistin resistance (regardless of ESBL genes or OmpK mutations)
   * 3 = Carbapenemase with colistin resistance (regardless of ESBL genes or OmpK mutations)
+
+### Resistance gene counts and drug class counts
 
 When resistance screening is enabled, Kleborate also quantifies how many acquired resistance genes are present and how many drug classes (in _addition_ to the intrinsic Bla/ampicillin phenotype) have at least one resistance determinant detected. A few things to note:
   * The presence of resistance _mutations_, and non-ESBL forms of core genes SHV/LEN/OKP, do not contribute to the resistance _gene_ count.
