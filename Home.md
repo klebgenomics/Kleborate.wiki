@@ -28,3 +28,18 @@ In the meantime, if you use Kleborate, please cite the component schemes that yo
 
 > Kaptive for O antigen (LPS) serotyping:
 [Wick, RR et. al. Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. _Journal of Clinical Microbiology_ (2018).](http://jcm.asm.org/content/56/6/e00197-18)
+
+
+#### Contact us
+
+Kleborate is under active development with many other Klebs genomic analysis tools and projects in progress. 
+
+Please get in touch via the GitHub [issues tracker](https://github.com/katholt/Kleborate/issues) if you have any issues, questions or ideas.
+
+For more on our lab, including other software, see [http://holtlab.net](http://holtlab.net)
+
+
+
+#### License
+
+[GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html)
