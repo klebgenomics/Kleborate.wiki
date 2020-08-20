@@ -69,11 +69,11 @@ GCF_000492415.1 | Klebsiella quasipneumoniae subsp. quasipneumoniae | strong | 1
 GCF_000492795.1 | Klebsiella quasipneumoniae subsp. similipneumoniae | strong | 2 | 5142035 | 5142035 | yes | ST1435 | 0 | 0 | 1 | 0 | - | 0 | - | 0 | - | 0 | - | 0 | - | - | wzi183 | KL21 | * | Very high | 96.81% |  | O12 | none | Very high | 99.01% |  | ST1435 | 18 | 88 | 128 | 116 | 11 | 99 | 237 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | OKP-B-7* | -
 
 
-#### Code testing
+## Code testing
 
 Unit tests are available in the /test directory of this repository
 
 
-#### Visualising outputs in microreact
+## Visualising outputs in microreact
 
 A helper script to assist users in formating their Kleborate results for viewing in Microreact is provided in the /scripts directory of this repository
