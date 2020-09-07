@@ -12,7 +12,9 @@ For _Klebsiella_ outside of the KpSC, Kleborate will accurately determine the sp
 
 See [[Background]] for more information on what Kleborate does and why.
 
-#### Citing Kleborate
+
+
+## Citing Kleborate
 
 A manuscript describing the Kleborate software in full is currently in preparation. (Note that the BLAST logic has been checked in the light of [this article](https://doi.org/10.1093/bioinformatics/bty833) describing a common misconception regarding the BLAST parameter -max_target_seqs.)
 
@@ -29,7 +31,8 @@ In the meantime, if you use Kleborate, please cite the component schemes that yo
 [Wick, RR et. al. Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. _Journal of Clinical Microbiology_ (2018).](http://jcm.asm.org/content/56/6/e00197-18)
 
 
-#### Contact us
+
+## Contact us
 
 Kleborate is under active development with many other Klebs genomic analysis tools and projects in progress. 
 
@@ -39,6 +42,6 @@ For more on our lab, including other software, see [http://holtlab.net](http://h
 
 
 
-#### License
+## License
 
 [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html)
