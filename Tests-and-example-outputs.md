@@ -4,7 +4,7 @@
 
 Run these commands to test out Kleborate using some of the test data provided in the /test directory of this repository:
 
-```
+```bash
 # 1) basic genotyping (no resistance typing; K serotype prediction using wzi allele only)
 kleborate -o results.txt -a Kleborate/test/test_genomes/GCF_002248955.1.fna.gz Kleborate/test/test_genomes/GCF_003095495.1.fna.gz Kleborate/test/test_genomes/GCF_000009885.1.fna.gz Kleborate/test/test_genomes/GCF_900501255.1.fna.gz Kleborate/test/test_genomes/GCF_000019565.1.fna.gz Kleborate/test/test_genomes/GCF_000492415.1.fna.gz Kleborate/test/test_genomes/GCF_000492795.1.fna.gz
 
@@ -71,9 +71,9 @@ GCF_000492795.1 | Klebsiella quasipneumoniae subsp. similipneumoniae | strong | 
 
 ## Code testing
 
-Unit tests are available in the /test directory of this repository
+Unit tests are available in the `/test` directory of this repository.
 
 
 ## Visualising outputs in microreact
 
-A helper script to assist users in formating their Kleborate results for viewing in Microreact is provided in the /scripts directory of this repository
+A helper script to assist users in formatting their Kleborate results for viewing in Microreact is provided in the `/scripts` directory of this repository
