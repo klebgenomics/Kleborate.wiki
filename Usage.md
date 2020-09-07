@@ -1,35 +1,49 @@
 ## Basic usage
 
 __Basic screening for species, MLST and virulence loci:__<br>
-`kleborate -o results.txt -a *.fasta`
+```bash
+kleborate -o results.txt -a *.fasta
+```
 
 __Turn on screening for resistance genes:__<br>
-`kleborate --resistance -o results.txt -a *.fasta`
+```bash
+kleborate --resistance -o results.txt -a *.fasta
+```
 
 __Turn on screening for K & O antigen loci:__<br>
-`kleborate --kaptive -o results.txt -a *.fasta`
+```bash
+kleborate --kaptive -o results.txt -a *.fasta
+```
 
 __Turn on all of Kleborate's optional screens (resistance genes, K and O loci):__<br>
-`kleborate --all -o results.txt -a *.fasta`
+```bash
+kleborate --all -o results.txt -a *.fasta
+```
 
 __Screen everything in a set of gzipped assemblies:__<br>
-`kleborate --all -o results.txt -a *.fasta.gz`
+```bash
+kleborate --all -o results.txt -a *.fasta.gz
+```
 
 
 
 ## Full usage options
 
 ```
-usage: kleborate -a ASSEMBLIES [ASSEMBLIES ...] [-r] [-s] [--kaptive_k]
+usage: kleborate -a ASSEMBLIES [ASSEMBLIES ...] [-r] [--kaptive_k]
                  [--kaptive_o] [-k] [--all] [-o OUTFILE]
                  [--kaptive_k_outfile KAPTIVE_K_OUTFILE]
-                 [--kaptive_o_outfile KAPTIVE_O_OUTFILE] [-h] [--version]
+                 [--kaptive_o_outfile KAPTIVE_O_OUTFILE]
+                 [--min_identity MIN_IDENTITY] [--min_coverage MIN_COVERAGE]
+                 [--min_spurious_identity MIN_SPURIOUS_IDENTITY]
+                 [--min_spurious_coverage MIN_SPURIOUS_COVERAGE]
+                 [--force_index] [-h] [--version]
 
 Kleborate: a tool for characterising virulence and resistance in Klebsiella
 
 Required arguments:
   -a ASSEMBLIES [ASSEMBLIES ...], --assemblies ASSEMBLIES [ASSEMBLIES ...]
-                        FASTA file(s) for assemblies, can be gzipped (.gz)
+                        FASTA file(s) for assemblies
 
 Screening options:
   -r, --resistance      Turn on resistance genes screening (default: no
@@ -51,6 +65,19 @@ Output options:
   --kaptive_o_outfile KAPTIVE_O_OUTFILE
                         File for full Kaptive O locus output (default: do not
                         save Kaptive O locus results to separate file)
+
+Settings:
+  --min_identity MIN_IDENTITY
+                        Minimum alignment identity for main results
+  --min_coverage MIN_COVERAGE
+                        Minimum alignment coverage for main results
+  --min_spurious_identity MIN_SPURIOUS_IDENTITY
+                        Minimum alignment identity for spurious results
+  --min_spurious_coverage MIN_SPURIOUS_COVERAGE
+                        Minimum alignment coverage for spurious results
+
+Other:
+  --force_index         Rebuild the BLAST index at the start of execution
 
 Help:
   -h, --help            Show this help message and exit
