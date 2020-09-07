@@ -6,13 +6,13 @@ Run these commands to test out Kleborate using some of the test data provided in
 
 ```
 # 1) basic genotyping (no resistance typing; K serotype prediction using wzi allele only)
-kleborate -o results.txt -a Kleborate/test/sequences/GCF_002248955.1.fna.gz Kleborate/test/sequences/GCF_003095495.1.fna.gz Kleborate/test/sequences/GCF_000009885.1.fna.gz Kleborate/test/sequences/GCF_900501255.1.fna.gz Kleborate/test/sequences/GCF_000019565.1.fna.gz Kleborate/test/sequences/GCF_000492415.1.fna.gz Kleborate/test/sequences/GCF_000492795.1.fna.gz
+kleborate -o results.txt -a Kleborate/test/test_genomes/GCF_002248955.1.fna.gz Kleborate/test/test_genomes/GCF_003095495.1.fna.gz Kleborate/test/test_genomes/GCF_000009885.1.fna.gz Kleborate/test/test_genomes/GCF_900501255.1.fna.gz Kleborate/test/test_genomes/GCF_000019565.1.fna.gz Kleborate/test/test_genomes/GCF_000492415.1.fna.gz Kleborate/test/test_genomes/GCF_000492795.1.fna.gz
 
 # 2) with resistance typing (K serotype prediction using wzi allele only)
-kleborate -o results_res.txt --resistance -a Kleborate/test/sequences/GCF_002248955.1.fna.gz Kleborate/test/sequences/GCF_003095495.1.fna.gz Kleborate/test/sequences/GCF_000009885.1.fna.gz Kleborate/test/sequences/GCF_900501255.1.fna.gz Kleborate/test/sequences/GCF_000019565.1.fna.gz Kleborate/test/sequences/GCF_000492415.1.fna.gz Kleborate/test/sequences/GCF_000492795.1.fna.gz
+kleborate -o results_res.txt --resistance -a Kleborate/test/test_genomes/GCF_002248955.1.fna.gz Kleborate/test/test_genomes/GCF_003095495.1.fna.gz Kleborate/test/test_genomes/GCF_000009885.1.fna.gz Kleborate/test/test_genomes/GCF_900501255.1.fna.gz Kleborate/test/test_genomes/GCF_000019565.1.fna.gz Kleborate/test/test_genomes/GCF_000492415.1.fna.gz Kleborate/test/test_genomes/GCF_000492795.1.fna.gz
 
 # 3) with resistance typing & full K/O serotype prediction using Kaptive (slower)
-kleborate -o results_res_kaptive.txt --all -a Kleborate/test/sequences/GCF_002248955.1.fna.gz Kleborate/test/sequences/GCF_003095495.1.fna.gz Kleborate/test/sequences/GCF_000009885.1.fna.gz Kleborate/test/sequences/GCF_900501255.1.fna.gz Kleborate/test/sequences/GCF_000019565.1.fna.gz Kleborate/test/sequences/GCF_000492415.1.fna.gz Kleborate/test/sequences/GCF_000492795.1.fna.gz
+kleborate -o results_res_kaptive.txt --all -a Kleborate/test/test_genomes/GCF_002248955.1.fna.gz Kleborate/test/test_genomes/GCF_003095495.1.fna.gz Kleborate/test/test_genomes/GCF_000009885.1.fna.gz Kleborate/test/test_genomes/GCF_900501255.1.fna.gz Kleborate/test/test_genomes/GCF_000019565.1.fna.gz Kleborate/test/test_genomes/GCF_000492415.1.fna.gz Kleborate/test/test_genomes/GCF_000492795.1.fna.gz
 ```
 
 
