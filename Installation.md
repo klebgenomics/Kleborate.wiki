@@ -3,7 +3,7 @@ Kleborate can be installed to your system for easy usage:
 ```bash
 git clone --recursive https://github.com/katholt/Kleborate.git
 cd Kleborate
-python setup.py install
+python3 setup.py install
 kleborate -h
 ```
 
