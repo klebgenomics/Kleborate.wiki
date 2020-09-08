@@ -37,6 +37,6 @@ Two clonal sublineages of _K. pneumoniae_ also have subspecies names, due to the
 
 #### Other _Klebsiella_ and Enterobacteriaceae
 
-More distant _Klebsiella_ species (_oxytoca_, _michiganensis_, _grimontii_ and _aerogenes_) will be accurately identified by Kleborate, although please note that the diversity and relevance of _K. pneumoniae_ virulence factors in these species is not yet well understood.
+More distant _Klebsiella_ species (_oxytoca_, _michiganensis_, _grimontii_ and _aerogenes_ etc.) will be accurately identified by Kleborate, although please note that the diversity and relevance of _K. pneumoniae_ virulence factors in these species is not yet well understood. 
 
 Kleborate will also yield reliable species identifications across the family Enterobacteriaceae, as different species sometimes end up in _Klebsiella_ collections. These names are again assigned based on the clades in a Mash-based tree, but were not as carefully curated as the _Klebsiella_ species (so take them with a grain of salt).
