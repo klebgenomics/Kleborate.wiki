@@ -4,6 +4,8 @@ Kleborate examines five key acquired virulence gene clusters that contribute to 
 * Kleborate will also report the lineage associated with the virulence sequence types, as outlined below and detailed in the corresponding papers (for yersiniabactin, we also report the predicted ICE<i>Kp</i> structure based on the _ybt_ lineage assignment). 
 * If the locus is not detected, Kleborate reports the ST as `0` and the lineage as `-`.
 * If <100% but >50% of the locus is detected, Kleborate will report these as (incomplete), along with the closest matching ST and its corresponding lineage. 
+* If the length of a nucleotide match is less than 100% but >90% of the length of the closest reported allele (i.e. a partial match), this is indicated with ?.
+* If the length of a nucleotide match is less than 90% of the length of the closest reported allele, this is reported in the spurious_virulence_genes column.
 
 ## Yersiniabactin and colibactin (primarily mobilised by ICE<i>Kp</i>)
 
