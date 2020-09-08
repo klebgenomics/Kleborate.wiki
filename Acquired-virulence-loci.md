@@ -1,14 +1,15 @@
 Kleborate examines five key acquired virulence gene clusters that contribute to hypervirulence in _K. pneumoniae_: the siderophores yersiniabactin (_ybt_), aerobactin (_iuc_) and salmochelin (_iro_), the genotoxin colibactin (_clb_), and the hypermucoidy locus _rmpADC_. We also screen for the alternative hypermucoidy marker gene _rmpA2_.
 
-* For each of these five loci, Kleborate will call a sequence type using the same logic as the MLST described above, using the locus-specific schemes defined in the [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html).
+* For each of _ybt_, _iuc_, _iro_ and _clb_, Kleborate will call a sequence type using the same logic as the MLST described above, using the locus-specific schemes defined in the [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). The same is also done for _rmpADC_ using a recently defined scheme (i.e. not yet defined in BIGSdb). 
 * Kleborate will also report the lineage associated with the virulence sequence types, as outlined below and detailed in the corresponding papers (for yersiniabactin, we also report the predicted ICE<i>Kp</i> structure based on the _ybt_ lineage assignment).
 * If the locus is not detected, Kleborate reports the ST as `0` and the lineage as `-`.
+* If 
 
 ## Yersiniabactin and colibactin (primarily mobilised by ICE<i>Kp</i>)
 
 We recently explored the diversity of the _K. pneumoniae_ integrative conjugative element (ICE<i>Kp</i>), which mobilises the yersiniabactin locus _ybt_, using genomic analysis of a diverse set of 2498 _Klebsiella_ (see [this paper](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000196)). Overall, we found _ybt_ in about a third of all _K. pneumoniae_ genomes (and _clb_ in about 14%). We identified 17 distinct lineages of _ybt_ (see figure) embedded within 14 structural variants of ICE<i>Kp</i> that can integrate at any of four tRNA-Asn sites in the chromosome. Based on this analysis, we developed a MLST-style approach for assigning yersiniabactin sequence types (YbST) and colibactin sequence types (CbST), which is implemented in Kleborate. Annotated reference sequences for each ICE<i>Kp</i> variant are included in the [data directory](https://github.com/katholt/Kleborate/tree/master/kleborate/data) of this repository). 
 
-* Three of the 17 _ybt_ lineages were associated with three lineages of colibactin, with which they are co-located in the same ICE structure designated ICE<i>Kp10</i> (_ybt 12_ with _clb 1_, _ybt 1_ with _clb 2A_, _ybt 17_ with _clb 2B_). 
+* Three of the 17 _ybt_ lineages were associated with three lineages of colibactin, with which they are co-located in the same ICE structure designated ICE<i>Kp10</i> (_ybt 12_ with _clb 1_, _ybt 1_ with _clb 2_; previously defined as _clb 2A_ in Lam et al. 2018, _ybt 17_ with _clb 3_; previously defined as _clb 2B_). 
 * One ICE structure (ICE<i>Kp1</i>) carries a variant of the salmochelin synthesis locus _iro_ (_iro3_) and _rmpADC_ hypermucoidy locus in addition to _ybt_ lineage 2 (_ybt 2_). 
 * Additionally, we identified a lineage of _ybt_ that is plasmid-encoded (_ybt 4_), representing a new mechanism for _ybt_ dispersal in _K. pneumoniae_ populations.
 
@@ -49,7 +50,7 @@ Please note that the aerobactin _iuc_ and salmochelin _iro_ lineage names were u
 
 Kleborate screens for alleles of the _rmpADC_ locus and the _rmpA2_ gene which can result in a hypermucoid phenotype.
 
-* _rmpA_ and _rmpA2_ share ~83% nucleotide identity so are easily distinguished, and are reported in separate columns.
+* _rmpA_ and _rmpA2_ share ~83% nucleotide identity so are easily distinguished, and are reported separately.
 * Alleles for each gene are sourced from the [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). For _rmpA_, we have also mapped these alleles to the various known locations for _rmpA_ in _Klebsiella_ (i.e. major virulence plasmids KpVP-1 and KpVP-2; other virulence plasmids simply designated as VP; ICE<i>Kp1</i> and the chromosome in rhinoscleromatis).
 * Unique (non-overlapping) nucleotide BLAST hits with >95% identity and >50% coverage are reported. Note multiple hits to the same gene are reported if found (e.g. the NTUH-K2044 genome carries _rmpA_ in the virulence plasmid and also in ICE<i>Kp1</i>, which is reported in the _rmpA_ column as rmpA_11(ICEKp1),rmpA_2(KpVP-1)).
 * Truncations in the _rmpA_ and _rmpA2_ genes are expressed as a percentage of the amino acid length from the start codon, e.g. rmpA_5-54% indicates the RmpA protein is truncated after 54% length of the intact amino acid sequence. These truncations appear to be common, due to insertions and deletions within a poly-G tract, and almost certainly result in loss of protein function.
