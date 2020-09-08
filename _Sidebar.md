@@ -3,8 +3,9 @@
 * [[Installation]]
 * [[Usage]]
 * [[Tests and example outputs]]
+* [[Assembly quality]]
 * Typing available in Kleborate
-  * [[Assembly quality and species detection]]
+  * [[Species detection]]
   * [[MLST]]
   * [[Acquired virulence loci]]
   * [[Antimicrobial resistance]]
