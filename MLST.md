@@ -4,6 +4,8 @@ Genomes identified by Kleborate as belonging to the _K. pneumoniae_ species comp
 
 A copy of the MLST alleles and ST definitions is stored in the [data directory](https://github.com/katholt/Kleborate/tree/master/kleborate/data) of this repository. See [here](https://github.com/katholt/Kleborate/wiki/Installation/_edit#updating-the-mlst-database) for instructions on how to update the MLST database in your copy of Kleborate.
 
+The sublineage corresponding to ST67 is known as _K. pneumoniae_ subsp. _rhinoscleromatis_ because it causes rhinoscleroma, a chronic granulomatous infection of the nose and upper airways of humans. To alert users to this, when ST67 is detected by Kleborate this is reported in the ST column as 'ST67 (subsp. rhinoscleromatis)'.
+
 Notes on Kleborate's MLST calls:
 * Kleborate makes an effort to report the closest matching ST if a precise match is not found.
 * Imprecise allele matches are indicated with a `*`.
