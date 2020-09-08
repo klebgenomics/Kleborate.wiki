@@ -1,9 +1,9 @@
 Kleborate examines five key acquired virulence gene clusters that contribute to hypervirulence in _K. pneumoniae_: the siderophores yersiniabactin (_ybt_), aerobactin (_iuc_) and salmochelin (_iro_), the genotoxin colibactin (_clb_), and the hypermucoidy locus _rmpADC_. We also screen for the alternative hypermucoidy marker gene _rmpA2_.
 
-* For each of _ybt_, _iuc_, _iro_ and _clb_, Kleborate will call a sequence type using the same logic as the MLST described above, using the locus-specific schemes defined in the [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). The same is also done for _rmpADC_ using a recently defined scheme (i.e. not yet defined in BIGSdb). 
-* Kleborate will also report the lineage associated with the virulence sequence types, as outlined below and detailed in the corresponding papers (for yersiniabactin, we also report the predicted ICE<i>Kp</i> structure based on the _ybt_ lineage assignment).
+* For each of _ybt_, _iuc_, _iro_ and _clb_, Kleborate will call a sequence type using the same logic as the MLST described above, using the locus-specific schemes defined in the [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html) IF >50% of a locus matches to a defined ST (i.e. for _ybt_, which is comprised of 11 genes, at least 6 alleles need to match exactly to a defined YbST profile for a ST, or in this case the closest matching ST, to be reported). The same is also done for _rmpADC_ using a recently defined scheme, which has not yet been defined in BIGSdb. See below for more details. 
+* Kleborate will also report the lineage associated with the virulence sequence types, as outlined below and detailed in the corresponding papers (for yersiniabactin, we also report the predicted ICE<i>Kp</i> structure based on the _ybt_ lineage assignment). 
 * If the locus is not detected, Kleborate reports the ST as `0` and the lineage as `-`.
-* If 
+* If <100% but >50% of the locus is detected, Kleborate will report these as (incomplete), along with the closest matching ST and its corresponding lineage. 
 
 ## Yersiniabactin and colibactin (primarily mobilised by ICE<i>Kp</i>)
 
