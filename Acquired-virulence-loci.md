@@ -6,6 +6,7 @@ Kleborate examines five key acquired virulence gene clusters that contribute to 
 * If <100% but >50% of the locus is detected, Kleborate will report these as (incomplete), along with the closest matching ST and its corresponding lineage. 
 * If the length of a nucleotide match is less than 100% but >90% of the length of the closest reported allele (i.e. a partial match), this is indicated with ?.
 * If the length of a nucleotide match is less than 90% of the length of the closest reported allele, this is reported in the spurious_virulence_genes column.
+* For genomes with multiple copies of a virulence locus (e.g. a strain that carries ICE_Kp1_ and the KpVP-1 plasmid will have two copies of _iro_ and _rmp_), Kleborate will report and assign a ST or closest matching ST to each of these virulence loci provided that the locus is relatively intact in the genome (i.e. >50% of the locus is present on a single contig) and according to the above criteria.  
 
 ## Yersiniabactin and colibactin (primarily mobilised by ICE<i>Kp</i>)
 
