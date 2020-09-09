@@ -17,8 +17,21 @@ AMR genes with truncations that exceed 10% of the expected amino acid length are
 ## SHV mutations associated with ESBL resistance and resistance to inhibitors
 There exists large discrepancies in the functional subclass assignment (e.g. narrow-spectrum, ESBL etc.) of beta-lactamases across the various AMR databases. Complicating the functional class assignment for the SHV beta-lactamases is the fact that _Kp_ strains carry an intrinsic SHV gene that confers only narrow spectrum resistance, and can be difficult to distinguish from the mobile ESBL forms of SHV. Recent mathematical modelling of the SHV alleles, followed by experimental validation, has revealed significant amino acid mutations that distinguish ESBL alleles from "wild type" narrow spectrum alleles and those with resistance to beta-lactamase inhibitors (see [this paper](https://aac.asm.org/content/64/7/e02293-19.abstract) for more information). Notably, substitutions at amino acid positions 179 or 238 are essential for ESBLs while those at position 69 are linked to resistance of beta-lactamase inhibitors.
 
-These mutations, along with those at the positions outlined in the table below, are detected and reported in the 'SHV_mutations' column. Further, detection of essential mutations will guide the placement of novel SHV alleles to the suitable drug class column (e.g. detection of an ESBL-associated mutation will place the novel SHV allele in the ESBL column).
+These mutations, along with those at the positions outlined in the table below, are detected and reported in the 'SHV_mutations' column. Further, detection of essential mutations (i.e. those marked as class modifying) will guide the placement of novel SHV alleles to the suitable drug class column (e.g. detection of an ESBL-associated mutation at site 238 will place the novel SHV allele in the ESBL column).
 
+| AA site      | Residue in SHV-1   | Known mutations | Class modifying?   |
+| -------------| ------------- |------------------| ------------------|
+| 238          | G         | S, A |  ESBL |
+| 179          | D         | N, A, G | ESBL|
+| 169          | L        | R | ESBL |
+| 148          | K         | V | ESBL (only with 35Q)|
+| 69        | M         | I, L | Bla_inhR |
+| 25        | A         | T, S | - |
+| 35        | L        | Q | - |
+| 156         | G         | D | - |
+| 146         | A        | T, V | - |
+| 234        | K         | R | - |
+| 240        | E         | K, R | - |
 
 ## Additional chromosomal mutations associated with AMR
 Using the `--resistance` option also turns on screening for chromosomal mutations for which there is strong evidence of an association with clinical resistance in KpSC (note these are ONLY reported if the genome was recognised as part of the KpSC):
