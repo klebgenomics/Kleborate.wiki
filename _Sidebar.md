@@ -3,7 +3,7 @@
 * [[Installation]]
 * [[Usage]]
 * [[Tests and example outputs]]
-* [[Assembly quality metrics]]
+* [[Assembly quality]]
 * Typing available in Kleborate
   * [[Species detection]]
   * [[MLST]]
