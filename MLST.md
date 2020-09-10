@@ -16,7 +16,6 @@ The _K. pneumoniae_ clonal group CG67 is known as _K. pneumoniae_ subsp. _rhinos
 | --- | --- | --- |
 | 67, 68, 69, 3772, 3819  | _K. pneumoniae_| ST67 (subsp. rhinoscleromatis) |
 | 90, 91, 92, 93, 95, 96, 97, 381, 777, 3193 <br/> 3766, 3768, 3771, 3781, 3782, 3784, 3802, 3803 | _K. pneumoniae_| ST91 (subsp. ozaenae) |
-| 3766, 3768, 3771, 3781, 3782, 3784, 3802, 3803 | _K. pneumoniae_| ST3766 (subsp. ozaenae) |
 
 #### Changes to ST definitions
 *Note that allele definitions for ST1047 and ST1078 were changed in the MLST database in February 2018, and these new allele combinations are incorporated in Kleborate since v0.4.0. This is highly unusual and other allele and ST assignment should be stable across versions.*
