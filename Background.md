@@ -5,8 +5,8 @@ _K. pneumoniae_ has six close relatives (species and subspecies), and together t
 To learn more about taxonomy and population genomics of _Klebsiella pneumoniae_ and the KpSC, and what we know so far about the distribution of AMR, virulence, K and O types in the _Klebsiella pneumoniae_ population, see [Wyres, Lam & Holt, 2020, Nature Reviews Microbiology](https://www.nature.com/articles/s41579-019-0315-1).
 
 To make it easier to extract clinically relevant genotyping information on _K. pneumoniae_ and the KpSC using genome data, we have developed Kleborate- a genomic surveillance tool designed to: 
-*accurately identify species and sequence types
-*identify the key *acquired* genetic features for which there is strong evidence of association with either antibiotic resistance or hypervirulence in _K. pneumoniae sensu stricto_
-*optionally predict K and O types
+* accurately identify species and sequence types
+* identify the key *acquired* genetic features for which there is strong evidence of association with either antibiotic resistance or hypervirulence in _K. pneumoniae sensu stricto_
+* optionally predict K and O types
 
 While many generic tools can be used to identify sequence types or resistance determinants from bacterial genomes, we hope that this organism-specific tool will help avoid many of the common confusions faced by people working with _K. pneumoniae_ genomes, and also facilitate monitoring for the convergence of antibiotic resistance with the hypervirulence-associated factors noted above.
