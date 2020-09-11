@@ -1,13 +1,13 @@
 Kleborate examines five key acquired virulence gene loci that are associated with invasive infections and are found at high prevalence among hypervirulent _K. pneumoniae_ strains: the siderophores yersiniabactin (_ybt_), aerobactin (_iuc_) and salmochelin (_iro_), the genotoxin colibactin (_clb_), and the hypermucoidy locus _rmpADC_. Each of these loci comprises multiple genes and will only be reported if > 50% of the genes are detected. We also screen for the alternative hypermucoidy marker gene _rmpA2_.
 
 When the _ybt_, _clb_, _iuc_, _iro_ or _rmpADC_ loci are detected Kleborate will:
-* call a sequence type using the same logic as for [7-gene MLST](https://github.com/katholt/Kleborate/wiki/MLST)
-* report the phylogenetic lineage associated with each sequence type, as outlined below and detailed in the corresponding papers
-* report the structural variant of the mobile genetic element that is usually associated with that phylogenetic lineage (for _ybt_ and _iuc_ only)
+* Call a sequence type using the same logic as for [7-gene MLST](https://github.com/katholt/Kleborate/wiki/MLST)
+* Report the phylogenetic lineage associated with each sequence type, as outlined below and detailed in the corresponding papers
+* Report the structural variant of the mobile genetic element that is usually associated with that phylogenetic lineage (for _ybt_ and _iuc_ only)
 
 The _ybt_, _clb_, _iuc_ and _iro_ locus-specific ST schemes are defined in the _K. pneumoniae_ [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). The _rmpADC_ ST scheme is not yet available in BIGSdb but is described further below.
 
-#### Notes on virulence sequence type reporting  
+#### Notes on virulence sequence type reporting:  
 * Virulence locus STs are only reported if > 50% of the genes in a locus are detected (e.g. at least 6 of the 11 _ybt_ locus genes are required to report a _ybt_ ST)
 * If < 50% of the genes in a locus are detected, Kleborate reports the ST as `0` and the lineage as `-`.
 * If < 100% but > 50% of the genes in a locus are detected, Kleborate will report the locus as (incomplete), along with the closest matching ST and its corresponding phylogenetic lineage (e.g. if only 7 of the 11 _ybt_ genes are detected, this will be reported as `ybtX; ICEKpX (incomplete)`)
@@ -62,7 +62,7 @@ The _rmpA_ and _rmpA2_ genes are associated with the hypermucoidy phenotype that
 
 In light of this information, we screened and extracted the _rmpA_, _rmpD_ and _rmpC_ sequences from the 2733 genomes included in the aerobactin and salmochelin study, and generated a RmST typing scheme. We observed four distinct _rmp_ lineages, which were associated with the KpVP-1 (_rmp 1_), KpVP-2 (_rmp 2_), _iuc2A_ virulence plasmids (_rmp 2A_) and ICE<i>Kp1</i> (_rmp 3_). The details of this novel virulence typing scheme have not yet been published. As mentioned above, Kleborate will screen for _rmpADC_ and report a sequence type, along with the associated lineage and mobile genetic element, in addition to screening for _rmpA2_, which is reported in a separate column.
 
-Note:
+#### Note:
 * The _rmpA_ and _rmpA2_ share ~83% nucleotide identity so are easily distinguished.
 * Alleles for each gene are sourced from the [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html), while additional _rmpA_ alleles have also been added to Kleborate.
 * Unique (non-overlapping) nucleotide BLAST hits with >95% identity and >50% coverage are reported. Note multiple hits to the same gene are reported if found (e.g. the NTUH-K2044 genome carries _rmpA_ in the virulence plasmid and also in ICE<i>Kp1</i>, which is reported in the _rmpA_ column as rmpA_11(ICE<i>Kp1</i>),rmpA_2(KpVP-1)).
