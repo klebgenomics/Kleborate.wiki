@@ -3,7 +3,7 @@ Kleborate examines five key acquired virulence gene loci that are associated wit
 When the _ybt_, _clb_, _iuc_, _iro_ or _rmpADC_ loci are detected Kleborate will:
 * call a sequence type using the same logic as for [7-gene MLST](https://github.com/katholt/Kleborate/wiki/MLST)
 * report the phylogenetic lineage associated with each sequence type, as outlined below and detailed in the corresponding papers
-* report the structure of the mobile genetic element that is usually associated with that phylogenetic lineage (for _ybt_ and _iuc_ only)
+* report the structural variant of the mobile genetic element that is usually associated with that phylogenetic lineage (for _ybt_ and _iuc_ only)
 
 The _ybt_, _clb_, _iuc_ and _iro_ locus-specific ST schemes are defined in the _K. pneumoniae_ [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). The _rmpADC_ ST scheme is not yet available in BIGSdb but is described further below.
 
@@ -11,7 +11,7 @@ The _ybt_, _clb_, _iuc_ and _iro_ locus-specific ST schemes are defined in the _
 * Virulence locus STs are only reported if > 50% of the genes in a locus are detected (e.g. at least 6 of the 11 _ybt_ locus genes are required to report a _ybt_ ST)
 * If < 50% of the genes in a locus are detected, Kleborate reports the ST as `0` and the lineage as `-`.
 * If < 100% but > 50% of the genes in a locus are detected, Kleborate will report the locus as (incomplete), along with the closest matching ST and its corresponding phylogenetic lineage (e.g. if only 7 of the 11 _ybt_ genes are detected, this will be reported as `ybtX; ICEKpX (incomplete)`)
-* If the length of any single nucleotide allele match is less than 100% but >90% of the length of the closest reported allele (i.e. a partial match), this is indicated with `?` in the corresponding gene column.
+* If the length of any single nucleotide allele match is less than 100% but > 90% of the length of the closest reported allele (i.e. a partial match), this is indicated with `?` in the corresponding gene column.
 * If the length of a single nucleotide match is < 80% of the length of the closest reported allele, this is reported in the `spurious_virulence_genes` column. Read more about spurious hits [[here|Assembly-quality#spurious-hits]].
 * For genomes with multiple copies of a virulence locus (e.g. a strain that carries ICE<i>Kp1</i> and the KpVP-1 plasmid will have two copies of _iro_ and _rmp_), Kleborate will report and assign a ST or closest matching ST to each of these virulence loci provided that the locus is relatively intact in the genome (i.e. > 50% of the genes in a locus are present on a single contig) and according to the above criteria.  
 
