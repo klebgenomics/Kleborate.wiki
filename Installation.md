@@ -24,8 +24,9 @@ Kleborate can be installed to your system for easy usage:
 
 ```bash
 git clone --recursive https://github.com/katholt/Kleborate.git
-git submodule update
-cd Kleborate
+cd Kleborate/kaptive
+git pull https://github.com/katholt/Kaptive master
+cd ../
 python3 setup.py install
 kleborate -h
 ```
@@ -34,14 +35,14 @@ Alternatively, you can clone and run Kleborate without installation directly fro
 
 ```bash
 git clone --recursive https://github.com/katholt/Kleborate.git
-git submodule update
-Kleborate/kleborate-runner.py -h
+cd Kleborate/kaptive
+git pull https://github.com/katholt/Kaptive master
+../kleborate-runner.py -h
 ```
 
 See [[examples|Tests-and-example-outputs]] to test out your installation on some public genome data. And if you'd like to thoroughly check that everything works as intended, you can also run this repo's automated tests after installation (see `/test` directory).
 
-Note that Kleborate depends on a git submodule ([Kaptive](https://github.com/katholt/Kaptive)) which is why `--recursive` is required when cloning. When you clone or update your local copy of Kleborate using `git pull`, you should also run `git submodule update` to ensure that its Kaptive (and the Kaptive databases) is also up-to-date.
-
+Note that Kleborate depends on a git submodule ([Kaptive](https://github.com/katholt/Kaptive)) which is why `--recursive` is required when cloning. When you clone or update your local copy of Kleborate using `git pull`, you should also navigate to the kaptive directory and use 'git pull https://github.com/katholt/Kaptive master' to ensure that your copy of Kaptive (and the Kaptive databases) is also up-to-date.
 
 
 ## Updating the MLST database
