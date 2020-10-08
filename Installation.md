@@ -2,7 +2,7 @@
 
 Before you install Kleborate, make sure you have these installed:
 * [Python](https://www.python.org/) v3.6 or later
-* [Biopython](https://biopython.org/)
+* [Biopython](https://biopython.org/) v1.75 or later
 * [BLAST](https://www.ncbi.nlm.nih.gov/books/NBK279690) command line tools
 
 There are different ways to install these, but we recommend following the instructions on their websites or using a package manager such as [Homebrew](https://brew.sh/) or [APT](https://en.wikipedia.org/wiki/APT_(software)).
