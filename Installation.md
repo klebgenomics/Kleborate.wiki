@@ -3,7 +3,10 @@
 Before you install Kleborate, make sure you have these installed:
 * [Python](https://www.python.org/) v3.6 or later
 * [Biopython](https://biopython.org/) v1.75 or later
-* [BLAST](https://www.ncbi.nlm.nih.gov/books/NBK279690) command line tools
+* [BLAST+](https://www.ncbi.nlm.nih.gov/books/NBK279690) command line tools
+  * v2.7.1 or later is needed, as earlier versions have a bug with the `culling_limit` parameter and/or tblastx results.
+  * We test Kleborate on BLAST+ v2.7.1. Later versions will probably also work but stick to v2.7.1 if you want to play it safe.
+* [Mash](https://github.com/marbl/Mash) v2.0 or later
 
 There are different ways to install these, but we recommend following the instructions on their websites or using a package manager such as [Homebrew](https://brew.sh/) or [APT](https://en.wikipedia.org/wiki/APT_(software)).
 
@@ -13,6 +16,7 @@ To verify that you're ready to go, try running these commands from a terminal:
 python3 --version
 python3 -c "import Bio; print(Bio.__version__)"
 blastn -version
+mash --version
 ```
 Each of these should print a version number message. If not, troubleshoot that tool's installation before continuing!
 
@@ -26,7 +30,7 @@ Kleborate can be installed to your system for easy usage:
 git clone --recursive https://github.com/katholt/Kleborate.git
 cd Kleborate/kaptive
 git pull https://github.com/katholt/Kaptive master
-cd ../
+cd ..
 python3 setup.py install
 kleborate -h
 ```
@@ -37,12 +41,13 @@ Alternatively, you can clone and run Kleborate without installation directly fro
 git clone --recursive https://github.com/katholt/Kleborate.git
 cd Kleborate/kaptive
 git pull https://github.com/katholt/Kaptive master
-../kleborate-runner.py -h
+cd ..
+./kleborate-runner.py -h
 ```
 
 See [[examples|Tests-and-example-outputs]] to test out your installation on some public genome data. And if you'd like to thoroughly check that everything works as intended, you can also run this repo's automated tests after installation (see `/test` directory).
 
-Note that Kleborate depends on a git submodule ([Kaptive](https://github.com/katholt/Kaptive)) which is why `--recursive` is required when cloning. When you clone or update your local copy of Kleborate using `git pull`, you should also navigate to the kaptive directory and use 'git pull https://github.com/katholt/Kaptive master' to ensure that your copy of Kaptive (and the Kaptive databases) is also up-to-date.
+Note that Kleborate depends on a git submodule ([Kaptive](https://github.com/katholt/Kaptive)) which is why `--recursive` is required when cloning. When you clone or update your local copy of Kleborate using `git pull`, you should also navigate to the kaptive directory and use `git pull https://github.com/katholt/Kaptive master` to ensure that your copy of Kaptive (and the Kaptive databases) is also up-to-date.
 
 
 ## Updating the MLST database
@@ -59,4 +64,7 @@ cd Kleborate/scripts
 python3 getmlst.py --species "Klebsiella pneumoniae"
 mv Klebsiella_pneumoniae.fasta ../kleborate/data
 mv profiles_csv ../kleborate/data/kpneumoniae.txt
+rm -f ../kleborate/data/Klebsiella_pneumoniae.fasta.n*
 ```
+
+That last command deletes any existing BLAST database for the `Klebsiella_pneumoniae.fasta` file. When run, Kleborate will then rebuild the BLAST database for the new version of the file. Alternatively, you can run Kleborate with its `--force_index` option to make it rebuild all BLAST databases.
