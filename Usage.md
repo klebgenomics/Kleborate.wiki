@@ -1,3 +1,11 @@
+## Input files
+
+Kleborate takes _Klebsiella_ genome assemblies in FASTA format (can be gzipped). It will work on either draft or completed assemblies, though completed is better because it reduces the risk of fragmented genes/loci.
+
+If you have unassembled reads, you will need to assemble them before running Kleborate. You can try our [Unicycler](https://github.com/rrwick/Unicycler) assembler which works great on Illumina or hybrid Illumina + Nanopore/PacBio reads. Or check out this [guide to bacterial genome assembly](https://github.com/rrwick/Trycycler/wiki/Guide-to-bacterial-genome-assembly).
+
+
+
 ## Basic usage
 
 __Basic screening for species, MLST and virulence loci:__<br>
