@@ -73,7 +73,7 @@ GCF_000492795.1 | Klebsiella quasipneumoniae subsp. similipneumoniae | strong | 
 
 ## Code testing
 
-Unit tests are available in the `/test` directory of this repository.
+Unit tests are available in the `test` directory of this repository.
 
 
 ## Visualising outputs in microreact
