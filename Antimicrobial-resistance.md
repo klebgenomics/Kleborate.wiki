@@ -3,26 +3,21 @@ By using the `--resistance` option, Kleborate will screen for acquired resistanc
 ## Acquired AMR genes
 Kleborate screens input genomes against a curated version of the [CARD database](https://card.mcmaster.ca/) of acquired resistance gene alleles, and groups these by drug class for reporting purposes. The chromosomal _fosA_ and _oqxAB_ genes that are intrinsic to all KpSC are not reported and usually do not confer fosfomycin/fluoroquinolone resistance in these species. (Note the resistance database was recently updated; up to v1.0.0 we used an alternative database based on ARG-Annot.)
 
-Kleborate has logic to choose the best allele hit, annotate that hit with extra information and place it in an approprirate column in the output. In brief:
+Kleborate has logic to choose the best allele hit, annotate that hit with extra information and place it in an approprirate column in the output.
+
+In brief:
 * Exact nucleotide matches are preferred, followed by exact amino acid matches, followed by inexact nucleotide matches.
-* Annotations indicate aspects of the hit:
-  * `^`: inexact nucleotide but exact amino acid match
-  * `*`: inexact nucleotide and inexact amino acid match
-  * `?`: incomplete match
-  * `-X%`: truncated amino acid sequence (e.g. `-42%`)
-* The column indicates the confidence of the hit:
-  * strong hits go in the column for their drug class (e.g. `Bla_ESBL_acquired`)
-  * truncated hits go in the `truncated_resistance_hits` column
-  * low identity or low coverage hits go in the `spurious_resistance_hits` column
+* Annotations indicate aspects of the hit: `^` (inexact nucleotide but exact amino acid match), `*` (inexact nucleotide and inexact amino acid match), `?` (incomplete match) and `-X%` (truncated amino acid sequence).
+* The column indicates the confidence of the hit: strong hits go in the column for their drug class, truncated hits go in the `truncated_resistance_hits` column and low identity/coverage hits go in the `spurious_resistance_hits` column.
 
 And here is the logic in more detail:
-* In order to even consider a BLAST hit for an allele, it must exceed both 80% identity and 40% coverage (adjustable via the `--min_spurious_identity` and `--min_spurious_coverage` options).
+* In order to consider a BLAST hit, it must exceed both 80% identity and 40% coverage (adjustable via the `--min_spurious_identity` and `--min_spurious_coverage` options).
 * If the hit is 100% identity and 100% coverage, then it will be reported with no further annotation (e.g. `TEM-15`).
-* If no exact nucleotide match is found, Kleborate searches for an exact amino acid match, and will report this with a "^" symbol (e.g. `TEM-15^` indicates an exact match to the TEM-15 protein sequence but with 1 or more nucleotide differences).
-* If no exact amino acid match is found, the closest nucleotide match is reported with "*" symbol (e.g. `TEM-15*` indicates no precise nucleotide or amino acid match is found, but the closest nucleotide match is to TEM-15).
-* If the hit is less than 100% coverage, a "?" is added to the result (e.g. `TEM-15?` indicates an incomplete match at 100% identity, and `TEM-15*?` indicates an incomplete match at >100% identity).
+* If no exact nucleotide match is found, Kleborate searches for an exact amino acid match, and will report this with a `^` symbol. E.g. `TEM-15^` indicates an exact match to the TEM-15 protein sequence but with one or more nucleotide differences.
+* If no exact amino acid match is found, the closest nucleotide match is reported with a `*` symbol. E.g. `TEM-15*` indicates no precise nucleotide or amino acid match is found, but the closest nucleotide match is to TEM-15.
+* If the hit is less than 100% coverage, a `?` is added to the result E.g. `TEM-15?` indicates an incomplete match at 100% identity, and `TEM-15*?` indicates an incomplete match at >100% identity.
 * Kleborate will next translate the hit into amino acid sequence and look for truncations (expressed as % amino acid length from the start codon). If the result is less than 90%, it is added to the result (e.g. `TEM-15*-42%`) and the hit is reported in the `truncated_resistance_hits` column.
-* If the hit is less than 90% identity or 80% coverage (adjustable via the `--min_identity` and `--min_coverage` options), it is reported in the `spurious_resistance_hits` column. Otherwise, it is reported in the column for its drug class.
+* If the hit is less than 90% identity or 80% coverage (adjustable via the `--min_identity` and `--min_coverage` options), it is reported in the `spurious_resistance_hits` column. Otherwise, it is reported in the column for its drug class (e.g. `Bla_ESBL_acquired`).
 
 
 ## SHV beta-lactamases
