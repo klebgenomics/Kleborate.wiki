@@ -7,6 +7,15 @@ When the _ybt_, _clb_, _iuc_, _iro_ or _rmpADC_ loci are detected Kleborate will
 
 The _ybt_, _clb_, _iuc_ and _iro_ locus-specific ST schemes are defined in the _K. pneumoniae_ [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). The _rmpADC_ ST scheme is not yet available in BIGSdb but is described further below.
 
+
+#### Notes on virulence allele reporting:
+
+Virulence alleles are treated in the same way as [[MLST]] alleles:
+* In order to consider a BLAST hit, it must exceed both 80% identity and 40% coverage (adjustable via the --min_spurious_identity and --min_spurious_coverage options).
+* Hits that fail to meet 90% identity and 80% coverage (adjustable via the `--min_identity` and `--min_coverage` options) are reported in the `spurious_virulence_hits` column but not used for sequence typing.
+* Imperfect hits (either <100% identity or <100% coverage) are reported with a `*`. E.g. `15*` means that no perfect match was found but the closest match is allele 15.
+* Kleborate will next translate the hit into amino acid sequence and look for truncations (expressed as % amino acid length from the start codon). If the result is less than 90%, it is added to the result (e.g. `15*-42%`).
+
 #### Notes on virulence sequence type reporting:  
 * Virulence locus STs are only reported if > 50% of the genes in a locus are detected (e.g. at least 6 of the 11 _ybt_ locus genes are required to report a _ybt_ ST)
 * If < 50% of the genes in a locus are detected, Kleborate reports the ST as `0` and the lineage as `-`.
