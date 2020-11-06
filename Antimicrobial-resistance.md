@@ -15,9 +15,9 @@ And here is the logic in more detail:
 * If the hit is 100% identity and 100% coverage, then it will be reported with no further annotation (e.g. `TEM-15`).
 * If no exact nucleotide match is found, Kleborate searches for an exact amino acid match, and will report this with a `^` symbol. E.g. `TEM-15^` indicates an exact match to the TEM-15 protein sequence but with one or more nucleotide differences.
 * If no exact amino acid match is found, the closest nucleotide match is reported with a `*` symbol. E.g. `TEM-15*` indicates no precise nucleotide or amino acid match is found, but the closest nucleotide match is to TEM-15.
-* If the hit is less than 100% coverage, a `?` is added to the result E.g. `TEM-15?` indicates an incomplete match at 100% identity, and `TEM-15*?` indicates an incomplete match at >100% identity.
+* If the hit is less than 100% coverage, a `?` is added to the result E.g. `TEM-15?` indicates an incomplete match at 100% identity, and `TEM-15*?` indicates an incomplete match at <100% identity.
 * Kleborate will next translate the hit into amino acid sequence and look for truncations (expressed as % amino acid length from the start codon). If the result is less than 90%, it is added to the result (e.g. `TEM-15*-42%`) and the hit is reported in the `truncated_resistance_hits` column.
-* If the hit is less than 90% identity or 80% coverage (adjustable via the `--min_identity` and `--min_coverage` options), it is reported in the `spurious_resistance_hits` column. Otherwise, it is reported in the column for its drug class (e.g. `Bla_ESBL_acquired`).
+* If the hit is less than 90% identity or 80% nucleotide coverage (adjustable via the `--min_identity` and `--min_coverage` options), it is reported in the `spurious_resistance_hits` column. Otherwise, it is reported in the column for its drug class (e.g. `Bla_ESBL_acquired`).
 
 
 ## SHV beta-lactamases
