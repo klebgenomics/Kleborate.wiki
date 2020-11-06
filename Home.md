@@ -8,7 +8,7 @@ Kleborate is a tool to screen genome assemblies of _Klebsiella pneumoniae_ and t
  * antimicrobial resistance: acquired genes, SNPs, gene truncations and intrinsic β-lactamases
  * K (capsule) and O antigen (LPS) serotype prediction, via _wzi_ alleles and [Kaptive](https://github.com/katholt/Kaptive)
  
-For _Klebsiella_ species outside of the KpSC, Kleborate will accurately determine the species and will report the presence of any accessory genes detected (AMR, virulence, K & O types); however species-focused markers (mutational resistance, MLST) will not be reported.
+For _Klebsiella_ species outside of the KpSC, Kleborate will accurately determine the species and will report the presence of any accessory genes detected (AMR, virulence, K & O types); however species-focused markers (mutational resistance, MLST) and divergent forms of the virulence, K and O loci will not be reported.
 
 See [[Background]] for more information on what Kleborate does and why.
 
