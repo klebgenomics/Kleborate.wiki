@@ -57,7 +57,7 @@ Using the `--resistance` option also turns on screening for chromosomal mutation
 Note these do not count towards acquired resistance gene counts, but do count towards drug classes (with the exception of Omp mutations, whose spectrum of effects depends on the presence of acquired beta-lactamases and thus their impact on specific beta-lactam drug classes is hard to predict).
 
 ## Reporting of AMR determinants by drug class
-All resistance results (both for the gene screen and mutation screen) are grouped by drug class (according to the [ARG-Annot](https://www.ncbi.nlm.nih.gov/pubmed/24145532) DB), with beta-lactamases broken down into [Lahey](https://www.lahey.org/Studies/) classes (now maintained at [BLDB](http://www.bldb.eu/)), as follows: 
+All resistance results (both for the gene screen and mutation screen) are grouped by drug class (according to the [ARG-Annot](https://www.ncbi.nlm.nih.gov/pubmed/24145532) DB), with beta-lactamases broken down into Lahey classes (now maintained at [BLDB](http://www.bldb.eu/)), as follows: 
 * AGly_acquired (aminoglycosides)
 * Bla_acquired (beta-lactamases)
 * Bla_inhR (beta-lactamases with resistance to beta-lactamase inhibitors)
