@@ -1,7 +1,7 @@
 By using the `--resistance` option, Kleborate will screen for acquired resistance genes and some chromosomal mutations for which there is good evidence of association with drug resistance.
 
 ## Acquired AMR genes
-Kleborate screens input genomes against a curated version of the [CARD database](https://card.mcmaster.ca/) of acquired resistance gene alleles, and groups these by drug class for reporting purposes. The chromosomal _fosA_ and _oqxAB_ genes that are intrinsic to all KpSC are not reported and usually do not confer fosfomycin/fluoroquinolone resistance in these species. (Note the resistance database was recently updated; up to v1.0.0 we used an alternative database based on ARG-Annot.)
+Kleborate screens input genomes against a curated version of the [CARD database](https://card.mcmaster.ca/) of acquired resistance gene alleles (see the following [spreadsheet](https://figshare.com/articles/dataset/CARD_v3_0_8_AMR_database_curation_for_Kleborate/13256759) for details on curation), and groups these by drug class for reporting purposes. The chromosomal _fosA_ and _oqxAB_ genes that are intrinsic to all KpSC are not reported and usually do not confer fosfomycin/fluoroquinolone resistance in these species. (Note the resistance database was recently updated; up to v1.0.0 we used an alternative database based on ARG-Annot.)
 
 Kleborate has logic to choose the best allele hit, annotate that hit with extra information and place it in an approprirate column in the output.
 
