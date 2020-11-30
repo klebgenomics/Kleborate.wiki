@@ -3,6 +3,7 @@
 Before you install Kleborate, make sure you have these installed:
 * [Python](https://www.python.org/) v3.6 or later
 * [Biopython](https://biopython.org/) v1.75 or later
+  * If when you run Kleborate you see an error that says `ImportError: cannot import name 'substitution_matrices'`, that means your version of Biopython is too old and needs to be updated.
 * [BLAST+](https://www.ncbi.nlm.nih.gov/books/NBK279690) command line tools
   * v2.7.1 or later is needed, as earlier versions have a bug with the `culling_limit` parameter and/or tblastx results.
   * We test Kleborate on BLAST+ v2.7.1. Later versions will probably also work but stick to v2.7.1 if you want to play it safe.
