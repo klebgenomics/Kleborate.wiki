@@ -18,8 +18,11 @@ See [[Background]] for more information on what Kleborate does and why.
 
 A manuscript describing the Kleborate software in full is currently in preparation. (Note that the BLAST logic has been checked in the light of [this article](https://doi.org/10.1093/bioinformatics/bty833) describing a common misconception regarding the BLAST parameter `-max_target_seqs`.)
 
-In the meantime, if you use Kleborate, please cite the component schemes that you report:<br>
-> Yersiniabactin and colibactin (ICE<i>Kp</i>) [Lam, MMC. et al. Genetic diversity, mobilisation and spread of the yersiniabactin-encoding mobile element ICE<i>Kp</i> in _Klebsiella pneumoniae_ populations. _Microbial Genomics_ (2018).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000196)
+In the meantime, if you use Kleborate, please cite the preprint: [Lam, MMC. et al. Genomic surveillance framework and global population structure for Klebsiella pneumoniae. _bioRxiv_ (2020).](https://www.biorxiv.org/content/10.1101/2020.12.14.422303v1)
+
+The following papers provide more information on the component schemes and genotyping incorporated in Kleborate:
+> Yersiniabactin and colibactin (ICE<i>Kp</i>): 
+[Lam, MMC. et al. Genetic diversity, mobilisation and spread of the yersiniabactin-encoding mobile element ICE<i>Kp</i> in _Klebsiella pneumoniae_ populations. _Microbial Genomics_ (2018).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000196)
 
 > Aerobactin and salmochelin:
 [Lam, MMC. et al. Tracking key virulence loci encoding aerobactin and salmochelin siderophore synthesis in _Klebsiella pneumoniae_. _Genome Medicine_ (2018).](https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-018-0587-5)
