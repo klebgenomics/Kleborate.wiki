@@ -16,9 +16,7 @@ See [[Background]] for more information on what Kleborate does and why.
 
 ## Citing Kleborate
 
-A manuscript describing the Kleborate software in full is currently in preparation. (Note that the BLAST logic has been checked in the light of [this article](https://doi.org/10.1093/bioinformatics/bty833) describing a common misconception regarding the BLAST parameter `-max_target_seqs`.)
-
-In the meantime, if you use Kleborate, please cite the preprint: [Lam, MMC. et al. Genomic surveillance framework and global population structure for Klebsiella pneumoniae. _bioRxiv_ (2020).](https://www.biorxiv.org/content/10.1101/2020.12.14.422303v1)
+If you use Kleborate, please cite the preprint: [Lam, MMC. et al. Genomic surveillance framework and global population structure for Klebsiella pneumoniae. _bioRxiv_ (2020).](https://www.biorxiv.org/content/10.1101/2020.12.14.422303v1)
 
 The following papers provide more information on the component schemes and genotyping incorporated in Kleborate:
 > Yersiniabactin and colibactin (ICE<i>Kp</i>): 
