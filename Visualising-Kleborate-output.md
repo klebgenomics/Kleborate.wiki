@@ -2,7 +2,7 @@ There are many interesting questions that can be investigated using the genotypi
 
 ## Kleborate-viz 
 
-To address this problem we've developed [Kleborate-viz](https://kleborate.erc.monash.edu/)- an app that takes the output of Kleborate and turns it into a series of interactive plots that help users explore and understand their data. You can use the raw table output from your local version of Kleborate or from the [Pathogenwatch website](https://pathogen.watch/). You can also optionally upload matched isolate metadata and/or minimum inhibitory concentration data, which will turn-on additional plot types.
+To address this problem we've developed [Kleborate-viz](https://kleborate.erc.monash.edu/)- an app that takes the output of Kleborate and turns it into a series of interactive plots that help users explore and understand their data (see examples in the screenshots below). You can use the raw table output from your local version of Kleborate or from the [Pathogenwatch website](https://pathogen.watch/). You can also optionally upload matched isolate metadata and/or minimum inhibitory concentration data, which will turn-on additional plot types. Alternatively, you can explore the two built in datasets described in the Kleborate paper.
 
 All plots are interactive: Choose which genomes to include using the species toggles and/or virulence-resistance scores heatmap on the left side-panel, and select the data variables to plot inside each of the individual plot tabs. You can also hover your curser over the plots to view the underlying data values, or choose to download a PDF of the plot(s) to view and edit offline. 
 
