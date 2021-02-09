@@ -12,4 +12,4 @@
   * [[Serotype prediction]]
   * [[Scores and counts]]
 * [[Typing from Illumina reads with SRST2]]
-*[[Visualising Kleborate output]]
+* [[Visualising Kleborate output]]
