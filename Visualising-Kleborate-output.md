@@ -1,6 +1,6 @@
 There are many interesting questions that can be investigated using the genotyping output from Kleborate, and hundreds of exciting ways to visualise the data (for examples see the [Kleborate paper](https://www.biorxiv.org/content/10.1101/2020.12.14.422303v2)). But with so much information sometimes it is hard to know where to start! 
 
-## Introducing Kleborate-viz <align="left"><img src="https://github.com/kelwyres/Kleborate-viz/blob/master/www/logo.png" alt="Kleborate-viz" width="50">
+## Introducing Kleborate-viz <img src="https://github.com/kelwyres/Kleborate-viz/blob/master/www/logo.png" alt="Kleborate-viz" width="100">
 
 To address this problem we've developed [Kleborate-viz](https://kleborate.erc.monash.edu/)- an app that takes the output of Kleborate and turns it into a series of interactive plots that help users explore and understand their data. You can use the raw table output from command-line Kleborate or from the [Pathogenwatch website](https://pathogen.watch/). You can also optionally upload matched isolate metadata and/or minimum inhibitory concentration data, which will turn-on additional plot types.
 
