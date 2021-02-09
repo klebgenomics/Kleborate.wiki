@@ -8,6 +8,14 @@ All plots are interactive: Choose which genomes to include using the species tog
 
 **You can access the live Kleborate-viz app [here](https://kleborate.erc.monash.edu/).** 
 
+<p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/Kleborate_viz_homepage.png" alt="Kleborate-viz home" width="500"></p>
+
+<p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/Kleborate_viz_genotypes_by_STs_tab.png" alt="Kleborate-viz genotypes by STs tab" width="500"></p>
+
+<p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/Kleborate_viz_tempral_trends_tab.png" alt="Kleborate-viz temporal trends tab" width="500"></p>
+
+<p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/Kleborate_viz_MICS_tab.png" alt="Kleborate-viz MICs tab" width="500"></p>
+
 For more instructions, comments and suggestions visit the [Kleborate-viz github page](https://github.com/kelwyres/Kleborate-viz).
 
 
