@@ -14,9 +14,11 @@ See [[Background]] for more information on what Kleborate does and why.
 
 
 
-## Citing Kleborate
+## Citing Kleborate and Kaptive
 
 If you use Kleborate, please cite the preprint: [Lam, MMC. et al. Genomic surveillance framework and global population structure for Klebsiella pneumoniae. _bioRxiv_ (2020).](https://www.biorxiv.org/content/10.1101/2020.12.14.422303v1)
+
+If you turned on Kaptive (`--kaptive`) for K and O locus typing please also cite [Wyres, KL. et al. Identification of _Klebsiella_ capsule synthesis loci from whole genome data. _Microbial Genomics_ (2016).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
 
 The following papers provide more information on the component schemes and genotyping incorporated in Kleborate:
 > Yersiniabactin and colibactin (ICE<i>Kp</i>): 
