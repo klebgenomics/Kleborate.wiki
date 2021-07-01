@@ -34,6 +34,9 @@ ICE<i>Kp</i> is occasionally found in other species within the KpSC, and even in
 
 <p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/ybt_trees.png" alt="ybt tree" width="70%"></p>
 
+The allele databases and virulence schemes for all virulence loci were updated in June 2021. This update included the addition of 11 novel _ybt_ lineages and 8 novel ICE_Kp_ variants for yersiniabactin, increasing the total number of _ybt_ lineages from 17 to 28 and ICE_Kp_ variants from 14 to 22. The annotated .gff files for the novel ICE_Kp_ variants have been deposited in the ICE_Kp_ references folder in the data directory. 
+
+
 ## Aerobactin and salmochelin (primarily mobilised by virulence plasmids)
 We further explored the genetic diversity of the aerobactin (_iuc_) and salmochelin (_iro_) loci among a dataset of 2733 _Klebsiella_ genomes (see [this paper](https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-018-0587-5)). We identified five _iro_ and six _iuc_ lineages (see figure), each of which was associated with a specific location within _K. pneumoniae_ genomes. Based on this analysis, we developed a MLST-style approach for assigning aerobactin sequence types (AbST) and salmochelin sequence types (SmST) which is implemented in Kleborate.
 
