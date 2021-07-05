@@ -34,7 +34,7 @@ ICE<i>Kp</i> is occasionally found in other species within the KpSC, and even in
 
 <p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/ybt_trees.png" alt="ybt tree" width="70%"></p>
 
-The allele databases and virulence schemes for all virulence loci were updated in June 2021. This update included the addition of 11 novel _ybt_ lineages and 8 novel ICE_Kp_ variants for yersiniabactin, increasing the total number of _ybt_ lineages from 17 to 28 and ICE_Kp_ variants from 14 to 22. The annotated .gff files for the novel ICE_Kp_ variants have been deposited in the ICE_Kp_ references folder in the data directory. 
+The allele databases and virulence schemes for all virulence loci were updated in June 2021. This update included the addition of 11 novel _ybt_ lineages and 8 novel ICE<i>Kp</i> variants for yersiniabactin, increasing the total number of _ybt_ lineages from 17 to 28 and ICE<i>Kp</i> variants from 14 to 22. The annotated .gff files for the novel ICE<i>Kp</i> variants are available in the ICE<i>Kp</i> references folder in the data directory. 
 
 <p align="center"><img src="https://github.com/katholt/Kleborate/blob/development/images/ybt_tree_jun2021.png" alt="ybt tree v2" width="70%"></p>
 
