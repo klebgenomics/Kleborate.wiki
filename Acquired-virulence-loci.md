@@ -5,7 +5,7 @@ When the _ybt_, _clb_, _iuc_, _iro_ or _rmpADC_ loci are detected Kleborate will
 * Report the phylogenetic lineage associated with each sequence type, as outlined below and detailed in the corresponding papers
 * Report the structural variant of the mobile genetic element that is usually associated with that phylogenetic lineage (for _ybt_ and _iuc_ only)
 
-The _ybt_, _clb_, _iuc_ and _iro_ locus-specific ST schemes are defined in the _K. pneumoniae_ [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html). The _rmpADC_ ST scheme is not yet available in BIGSdb but is described further below.
+The _ybt_, _clb_, _iuc_, _iro_ and _rmpADC_ locus-specific ST schemes are defined in the _K. pneumoniae_ [BIGSdb](http://bigsdb.pasteur.fr/klebsiella/klebsiella.html).
 
 
 #### Notes on virulence allele reporting:
@@ -24,17 +24,15 @@ Virulence alleles are treated in the same way as [[MLST]] alleles:
 
 ## Yersiniabactin and colibactin (primarily mobilised by ICE<i>Kp</i>)
 
-We recently explored the diversity of the <i>K. pneumoniae</i> integrative conjugative element (ICE<i>Kp</i>), which mobilises the yersiniabactin locus _ybt_, using genomic analysis of a diverse set of 2498 _Klebsiella_ (see [this paper](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000196)). Overall, we found _ybt_ in about a third of all _K. pneumoniae_ genomes (and _clb_ in about 14%). We identified 17 distinct lineages of _ybt_ (see figure) embedded within 14 structural variants of ICE<i>Kp</i> that can integrate at any of four tRNA-Asn sites in the chromosome. Based on this analysis, we developed a MLST-style approach for assigning yersiniabactin sequence types (YbST) and colibactin sequence types (CbST), which is implemented in Kleborate. Annotated reference sequences for each ICE<i>Kp</i> variant are included in the [data directory](https://github.com/katholt/Kleborate/tree/master/kleborate/data) of this repository). 
+We previously explored the diversity of the <i>K. pneumoniae</i> integrative conjugative element (ICE<i>Kp</i>), which mobilises the yersiniabactin locus _ybt_, using genomic analysis of a diverse set of 2498 _Klebsiella_ (see [this paper](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000196)). Overall, we found _ybt_ in about a third of all _K. pneumoniae_ genomes (and _clb_ in about 14%). We identified 17 distinct lineages of _ybt_ (see figure) embedded within 14 structural variants of ICE<i>Kp</i> that can integrate at any of four tRNA-Asn sites in the chromosome. Based on this analysis, we developed a MLST-style approach for assigning yersiniabactin sequence types (YbST) and colibactin sequence types (CbST), which is implemented in Kleborate. 
 
-* Three of the 17 _ybt_ lineages were associated with three lineages of colibactin, with which they are co-located in the same ICE structure designated ICE<i>Kp10</i>: _ybt 12_ with _clb 1_, _ybt 1_ with _clb 2_ (previously defined as _clb 2A_ in Lam et al. 2018), _ybt 17_ with _clb 3_ (previously defined as _clb 2B_ in Lam et al. 2018) 
+The allele databases and schemes were updated in June 2021 following inspection of 250 genomes for which Kleborate had identified putative novel ybt sequence types/lineages (unpublished). This update included the addition of 11 novel ybt lineages and 8 novel ICEKp variants for yersiniabactin, increasing the total number of ybt lineages from 17 to 28 and ICEKp variants from 14 to 22 (see figure below). Annotations for all reference ICEKp sequences are available in the ICEKp references folder in the data directory.
+
+* Three of the 28 _ybt_ lineages were associated with three lineages of colibactin, with which they are co-located in the same ICE structure designated ICE<i>Kp10</i>: _ybt 12_ with _clb 1_, _ybt 1_ with _clb 2_ (previously defined as _clb 2A_ in Lam et al. 2018), _ybt 17_ with _clb 3_ (previously defined as _clb 2B_ in Lam et al. 2018) 
 * One ICE structure (ICE<i>Kp1</i>) carries a variant of the salmochelin synthesis locus _iro_ (_iro3_) and _rmpADC_ hypermucoidy lineage 3 (_rmp3_; see below for more detail) in addition to _ybt_ lineage 2 (_ybt 2_). 
-* Additionally, we identified a lineage of _ybt_ that is plasmid-encoded (_ybt 4_), representing a new mechanism for _ybt_ dispersal in _K. pneumoniae_ populations.
+* Additionally, one lineage of _ybt_ is plasmid-encoded (_ybt 4_). 
 
-ICE<i>Kp</i> is occasionally found in other species within the KpSC, and even in other genera of Enterobacteriaceae (see [paper](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000196)), however most of the known variation included in the database is derived from _K. pneumoniae_.
-
-<p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/ybt_trees.png" alt="ybt tree" width="70%"></p>
-
-The allele databases and virulence schemes for all virulence loci were updated in June 2021. This update included the addition of 11 novel _ybt_ lineages and 8 novel ICE<i>Kp</i> variants for yersiniabactin, increasing the total number of _ybt_ lineages from 17 to 28 and ICE<i>Kp</i> variants from 14 to 22. The annotated .gff files for the novel ICE<i>Kp</i> variants are available in the ICE<i>Kp</i> references folder in the data directory. 
+ICE<i>Kp</i> is occasionally found in other species within the KpSC, and even in other genera of Enterobacteriaceae (see oringinal [paper](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000196)), however most of the known variation included in the database is derived from _K. pneumoniae_.
 
 <p align="center"><img src="https://github.com/katholt/Kleborate/blob/development/images/ybt_tree_jun2021.png" alt="ybt tree v2" width="70%"></p>
 
