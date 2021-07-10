@@ -13,10 +13,9 @@ For _Klebsiella_ species outside of the KpSC, Kleborate will accurately determin
 See [[Background]] for more information on what Kleborate does and why.
 
 
-
 ## Citing Kleborate and Kaptive
 
-If you use Kleborate, please cite the preprint: [Lam, MMC. et al. Genomic surveillance framework and global population structure for Klebsiella pneumoniae. _bioRxiv_ (2020).](https://www.biorxiv.org/content/10.1101/2020.12.14.422303v1)
+If you use Kleborate, please cite the paper: [Lam, MMC. et al. A genomic surveillance framework and genotyping tool for Klebsiella pneumoniae and its related species complex. _Nature Communications_ (2021).](https://www.nature.com/articles/s41467-021-24448-3)
 
 If you turned on Kaptive (`--kaptive`) for K and O locus typing please also cite [Wyres, KL. et al. Identification of _Klebsiella_ capsule synthesis loci from whole genome data. _Microbial Genomics_ (2016).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
 
@@ -33,6 +32,12 @@ The following papers provide more information on the component schemes and genot
 > Kaptive for O antigen (LPS) serotyping:
 [Wick, RR et. al. Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. _Journal of Clinical Microbiology_ (2018).](http://jcm.asm.org/content/56/6/e00197-18)
 
+
+## Interactive Kleborate reports on public data sets
+
+The [Kleborate paper](https://www.nature.com/articles/s41467-021-24448-3) reports results of genotyping ~10,000 public genomes that have been filtered to remove redundant sequences (e.g. outbreak clusters, identified as small genome-wide mash distance with same year, location and genotypes). The results can be explored in [Microreact](https://bit.ly/klebMR) (which shows the mash tree, Kleborate output & curated metadata) or [Kleborate-Viz](https://kleborate.erc.monash.edu/) (R shiny app). Kleborate-Viz also has the EuSCAPE dataset preloaded, or you can view your own Kleborate results.
+
+Kleborate is also included in [Klebsiella Pathogenwatch](https://pathogen.watch/) which shows interactive trees, maps and line lists for Klebsiella pneumoniae and allows you to analyse your own data in context of the public collections. See [this preprint](https://www.biorxiv.org/content/10.1101/2021.06.22.448967v2) for an example of how to use it.
 
 
 ## Contact us
