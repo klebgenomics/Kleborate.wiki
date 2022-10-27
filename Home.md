@@ -12,6 +12,14 @@ For _Klebsiella_ species outside of the KpSC, Kleborate will accurately determin
 
 See [[Background]] for more information on what Kleborate does and why.
 
+## Tutorial 
+A step-by-step tutorial, is available at [bit.ly/kleborate-workshop](bit.ly/kleborate-workshop), covering: 
+* Kleborate's features and their scientific rationale
+* How to run Kleborate 
+* Examples, illustrating how to run and interpret results
+* How to visualise results using Kleborate-Viz
+* Performance of Kleborate on nanopore data
+
 
 ## Citing Kleborate and Kaptive
 
