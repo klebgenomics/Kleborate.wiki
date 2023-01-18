@@ -64,7 +64,10 @@ Please note that the aerobactin _iuc_ and salmochelin _iro_ lineage names were u
 | *iro 2*         | *iro 4*         | _Enterobacter_ variant |
 | *iro 1*         | *iro 5*         | _E. coli_ variant |
 
-
+#### Note on _iucA_ sequence update:
+In Kleborate version 2.2.0 and earlier, the majority of _iucA_ alleles had a sequence length of 1791 bp, with the exception being those associated with lineage _iuc 5_ which have a length of 1725 bp. Related to this, _iucA_ in genomes with _iuc 3_ encoded a premature stop codon resulting in a significantly truncated and presumably non-functional IucA protein (i.e. at 2% length of the intact amino acid sequence), despite experimental evidence showing siderophore activity in _iuc 3_+ isolates. In light of this evidence, the sequences of _iucA_ genes with the longer ~1791 bp length were updated to ~1725 bp by removing the first 66 bp. These changes are captured in Kleborate version 2.3.0 onwards, and address the truncation issue in _iuc 3_+ genomes. The following _iucA_ alleles and AbST profiles have also been retired due to sequence redundancy following the update:
+* alleles: _iucA_48_, _iucA_49_, _iucA_52_
+* profiles: AbST 70, 82, 83
 
 ## Hypermucoidy genes
 
