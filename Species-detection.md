@@ -1,7 +1,7 @@
 Kleborate will attempt to identify the species of each input assembly. It does this by comparing the assembly using [Mash](https://mash.readthedocs.io/) to a curated set of _Klebsiella_ and other Enterobacteriaceae assemblies from NCBI, and reporting the species of the closest match. Kleborate considers a Mash distance ≤ 0.02 to be a strong species match. A distance of > 0.02 and ≤ 0.04 is a weak match and might indicate that your sample is a novel lineage or a hybrid between multiple _Klebsiella_ species.
 
 Here is an annotated tree of the reference assemblies, made by applying the [FastME](https://academic.oup.com/mbe/article/32/10/2798/1212138) algorithm to pairwise Mash distances:
-<p align="center"><img src="https://github.com/katholt/Kleborate/blob/master/images/species_tree.png" alt="Klebsiella species tree" width="90%"></p>
+<p align="center"><img src="https://github.com/katholt/Kleborate/blob/main/images/species_tree.png" alt="Klebsiella species tree" width="90%"></p>
 
 #### _K. pneumoniae_ species complex (KpSC)
 
