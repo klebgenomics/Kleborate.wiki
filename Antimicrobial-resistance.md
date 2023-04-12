@@ -38,14 +38,15 @@ These mutations, along with those at the positions outlined in the table below, 
 | -------------| ------------- |------------------| ------------------|
 | 238          | G         | S, A |  ESBL |
 | 179          | D         | N, A, G | ESBL|
-| 169          | L        | R | ESBL |
-| 148          | K         | V | ESBL (only with 35Q)|
+| 164-179 (omega loop)        | RWETELNEALPGDARD        | any change | ESBL |
+| 148          | L         | V | ESBL (only with 35Q)|
 | 69        | M         | I, L | Bla_inhR |
+| 234        | K         | R | Bla_inhR |
+| 235        | T         | A | Bla_inhR |
 | 25        | A         | T, S | - |
 | 35        | L        | Q | - |
 | 156         | G         | D | - |
 | 146         | A        | T, V | - |
-| 234        | K         | R | - |
 | 240        | E         | K, R | - |
 
 ## Additional chromosomal mutations associated with AMR
