@@ -28,9 +28,9 @@ Each of these should print a version number message. If not, troubleshoot that t
 Kleborate can be installed to your system for easy usage:
 
 ```bash
-git clone --recursive https://github.com/katholt/Kleborate.git
+git clone --recursive https://github.com/klebgenomics/Kleborate.git
 cd Kleborate/kaptive
-git pull https://github.com/katholt/Kaptive master
+git pull https://github.com/klebgenomics/Kaptive master
 cd ..
 python3 setup.py install
 kleborate -h
@@ -39,9 +39,9 @@ kleborate -h
 Alternatively, you can clone and run Kleborate without installation directly from its source directory:
 
 ```bash
-git clone --recursive https://github.com/katholt/Kleborate.git
+git clone --recursive https://github.com/klebgenomics/Kleborate.git
 cd Kleborate/kaptive
-git pull https://github.com/katholt/Kaptive master
+git pull https://github.com/klebgenomics/Kaptive master
 cd ..
 ./kleborate-runner.py -h
 ```
