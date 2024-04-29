@@ -29,6 +29,7 @@ Kleborate can be installed to your system for easy usage:
 
 ```bash
 git clone --recursive https://github.com/klebgenomics/Kleborate.git
+cd Kleborate
 python3 setup.py install
 kleborate -h
 ```
@@ -37,6 +38,7 @@ Alternatively, you can clone and run Kleborate without installation directly fro
 
 ```bash
 git clone --recursive https://github.com/klebgenomics/Kleborate.git
+cd Kleborate
 ./kleborate-runner.py -h
 ```
 
