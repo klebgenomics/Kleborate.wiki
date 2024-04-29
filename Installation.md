@@ -29,9 +29,6 @@ Kleborate can be installed to your system for easy usage:
 
 ```bash
 git clone --recursive https://github.com/klebgenomics/Kleborate.git
-cd Kleborate/kaptive
-git pull https://github.com/klebgenomics/Kaptive master
-cd ..
 python3 setup.py install
 kleborate -h
 ```
@@ -40,9 +37,6 @@ Alternatively, you can clone and run Kleborate without installation directly fro
 
 ```bash
 git clone --recursive https://github.com/klebgenomics/Kleborate.git
-cd Kleborate/kaptive
-git pull https://github.com/klebgenomics/Kaptive master
-cd ..
 ./kleborate-runner.py -h
 ```
 
